@@ -1,0 +1,1006 @@
+{
+ "themes": [
+  {
+   "id": "chiffres",
+   "order": 0,
+   "titleFr": "Chiffres",
+   "titleEn": "Numbers",
+   "sticker": "n3",
+   "words": [
+    {
+     "id": "one",
+     "order": 0,
+     "textFr": "un",
+     "textEn": "one",
+     "sticker": "n1",
+     "exampleFr": "J'ai un chat.",
+     "exampleEn": "I have one cat."
+    },
+    {
+     "id": "two",
+     "order": 1,
+     "textFr": "deux",
+     "textEn": "two",
+     "sticker": "n2",
+     "exampleFr": "Je vois deux oiseaux.",
+     "exampleEn": "I see two birds."
+    },
+    {
+     "id": "three",
+     "order": 2,
+     "textFr": "trois",
+     "textEn": "three",
+     "sticker": "n3",
+     "exampleFr": "J'ai trois ans.",
+     "exampleEn": "I am three."
+    },
+    {
+     "id": "four",
+     "order": 3,
+     "textFr": "quatre",
+     "textEn": "four",
+     "sticker": "n4",
+     "exampleFr": null,
+     "exampleEn": null
+    },
+    {
+     "id": "five",
+     "order": 4,
+     "textFr": "cinq",
+     "textEn": "five",
+     "sticker": "n5",
+     "exampleFr": null,
+     "exampleEn": null
+    }
+   ]
+  },
+  {
+   "id": "couleurs",
+   "order": 1,
+   "titleFr": "Couleurs",
+   "titleEn": "Colours",
+   "sticker": "cRed",
+   "words": [
+    {
+     "id": "red",
+     "order": 0,
+     "textFr": "rouge",
+     "textEn": "red",
+     "sticker": "cRed",
+     "exampleFr": "La pomme est rouge.",
+     "exampleEn": "The apple is red."
+    },
+    {
+     "id": "blue",
+     "order": 1,
+     "textFr": "bleu",
+     "textEn": "blue",
+     "sticker": "cBlue",
+     "exampleFr": "Le ciel est bleu.",
+     "exampleEn": "The sky is blue."
+    },
+    {
+     "id": "yellow",
+     "order": 2,
+     "textFr": "jaune",
+     "textEn": "yellow",
+     "sticker": "cYellow",
+     "exampleFr": "Le soleil est jaune.",
+     "exampleEn": "The sun is yellow."
+    },
+    {
+     "id": "green",
+     "order": 3,
+     "textFr": "vert",
+     "textEn": "green",
+     "sticker": "cGreen",
+     "exampleFr": "La feuille est verte.",
+     "exampleEn": "The leaf is green."
+    },
+    {
+     "id": "pink",
+     "order": 4,
+     "textFr": "rose",
+     "textEn": "pink",
+     "sticker": "cPink",
+     "exampleFr": null,
+     "exampleEn": null
+    }
+   ]
+  },
+  {
+   "id": "animaux",
+   "order": 2,
+   "titleFr": "Animaux",
+   "titleEn": "Animals",
+   "sticker": "fish",
+   "words": [
+    {
+     "id": "fish",
+     "order": 0,
+     "textFr": "poisson",
+     "textEn": "fish",
+     "sticker": "fish",
+     "exampleFr": "J'aime le poisson.",
+     "exampleEn": "I like fish."
+    },
+    {
+     "id": "cat",
+     "order": 1,
+     "textFr": "chat",
+     "textEn": "cat",
+     "sticker": "cat",
+     "exampleFr": "Le chat est petit.",
+     "exampleEn": "The cat is small."
+    },
+    {
+     "id": "dog",
+     "order": 2,
+     "textFr": "chien",
+     "textEn": "dog",
+     "sticker": "dog",
+     "exampleFr": "Mon chien est content.",
+     "exampleEn": "My dog is happy."
+    },
+    {
+     "id": "bird",
+     "order": 3,
+     "textFr": "oiseau",
+     "textEn": "bird",
+     "sticker": "bird",
+     "exampleFr": "L'oiseau peut voler.",
+     "exampleEn": "The bird can fly."
+    },
+    {
+     "id": "cow",
+     "order": 4,
+     "textFr": "vache",
+     "textEn": "cow",
+     "sticker": "cow",
+     "exampleFr": null,
+     "exampleEn": null
+    },
+    {
+     "id": "hen",
+     "order": 5,
+     "textFr": "poule",
+     "textEn": "hen",
+     "sticker": "hen",
+     "exampleFr": null,
+     "exampleEn": null
+    }
+   ]
+  },
+  {
+   "id": "nourriture",
+   "order": 3,
+   "titleFr": "Nourriture",
+   "titleEn": "Food",
+   "sticker": "apple",
+   "words": [
+    {
+     "id": "apple",
+     "order": 0,
+     "textFr": "pomme",
+     "textEn": "apple",
+     "sticker": "apple",
+     "exampleFr": "Je mange une pomme.",
+     "exampleEn": "I eat an apple."
+    },
+    {
+     "id": "banana",
+     "order": 1,
+     "textFr": "banane",
+     "textEn": "banana",
+     "sticker": "banana",
+     "exampleFr": null,
+     "exampleEn": null
+    },
+    {
+     "id": "bread",
+     "order": 2,
+     "textFr": "pain",
+     "textEn": "bread",
+     "sticker": "bread",
+     "exampleFr": "Je veux du pain.",
+     "exampleEn": "I want bread."
+    },
+    {
+     "id": "milk",
+     "order": 3,
+     "textFr": "lait",
+     "textEn": "milk",
+     "sticker": "milk",
+     "exampleFr": null,
+     "exampleEn": null
+    },
+    {
+     "id": "egg",
+     "order": 4,
+     "textFr": "oeuf",
+     "textEn": "egg",
+     "sticker": "egg",
+     "exampleFr": null,
+     "exampleEn": null
+    }
+   ]
+  },
+  {
+   "id": "alphabet",
+   "order": 4,
+   "titleFr": "Alphabet",
+   "titleEn": "Alphabet",
+   "sticker": "letters",
+   "words": []
+  },
+  {
+   "id": "famille",
+   "order": 5,
+   "titleFr": "Famille",
+   "titleEn": "Family",
+   "sticker": "heart",
+   "words": []
+  },
+  {
+   "id": "objets",
+   "order": 6,
+   "titleFr": "Objets du quotidien",
+   "titleEn": "Everyday objects",
+   "sticker": "ball",
+   "words": []
+  },
+  {
+   "id": "expressions",
+   "order": 7,
+   "titleFr": "Expressions",
+   "titleEn": "Expressions",
+   "sticker": "bubble",
+   "words": []
+  },
+  {
+   "id": "conversations",
+   "order": 8,
+   "titleFr": "Conversations",
+   "titleEn": "Conversations",
+   "sticker": "bubble",
+   "words": []
+  }
+ ],
+ "reading": [
+  {
+   "id": "fr-r1",
+   "lang": "fr",
+   "level": 1,
+   "title": "Le chat",
+   "sticker": "cat",
+   "text": "Le chat dort sur le lit.",
+   "order": 0
+  },
+  {
+   "id": "fr-r2",
+   "lang": "fr",
+   "level": 1,
+   "title": "Le poisson",
+   "sticker": "fish",
+   "text": "Le petit poisson nage dans la mer bleue.",
+   "order": 1
+  },
+  {
+   "id": "fr-r3",
+   "lang": "fr",
+   "level": 2,
+   "title": "Au marché",
+   "sticker": "banana",
+   "text": "Ce matin, maman achète des bananes, du pain et du lait au marché.",
+   "order": 2
+  },
+  {
+   "id": "fr-r4",
+   "lang": "fr",
+   "level": 2,
+   "title": "Mon chien",
+   "sticker": "dog",
+   "text": "Mon chien court vite dans le jardin. Il aime jouer avec sa balle rouge.",
+   "order": 3
+  },
+  {
+   "id": "fr-r5",
+   "lang": "fr",
+   "level": 3,
+   "title": "La pluie",
+   "sticker": "cBlue",
+   "text": "Quand la pluie tombe, les enfants rentrent vite. Ils regardent les gouttes glisser sur la fenêtre.",
+   "order": 4
+  },
+  {
+   "id": "en-r1",
+   "lang": "en",
+   "level": 1,
+   "title": "The cat",
+   "sticker": "cat",
+   "text": "The cat is on the bed.",
+   "order": 0
+  },
+  {
+   "id": "en-r2",
+   "lang": "en",
+   "level": 1,
+   "title": "The fish",
+   "sticker": "fish",
+   "text": "The little fish swims in the blue sea.",
+   "order": 1
+  },
+  {
+   "id": "en-r3",
+   "lang": "en",
+   "level": 2,
+   "title": "At the market",
+   "sticker": "banana",
+   "text": "This morning, Mum buys bananas, bread and milk at the market.",
+   "order": 2
+  },
+  {
+   "id": "en-r4",
+   "lang": "en",
+   "level": 2,
+   "title": "My dog",
+   "sticker": "dog",
+   "text": "My dog runs fast in the garden. He likes to play with his red ball.",
+   "order": 3
+  },
+  {
+   "id": "en-r5",
+   "lang": "en",
+   "level": 3,
+   "title": "The rain",
+   "sticker": "cBlue",
+   "text": "When the rain falls, the children run home. They watch the drops slide down the window.",
+   "order": 4
+  }
+ ],
+ "twisters": [
+  {
+   "id": "fr-t1",
+   "lang": "fr",
+   "sound": "ch / s",
+   "text": "Les chaussettes de l’archiduchesse sont-elles sèches ?",
+   "order": 0
+  },
+  {
+   "id": "fr-t2",
+   "lang": "fr",
+   "sound": "s / ch",
+   "text": "Un chasseur sachant chasser doit savoir chasser sans son chien.",
+   "order": 1
+  },
+  {
+   "id": "fr-t3",
+   "lang": "fr",
+   "sound": "t / r",
+   "text": "Trois tortues trottaient sur un trottoir très étroit.",
+   "order": 2
+  },
+  {
+   "id": "fr-t4",
+   "lang": "fr",
+   "sound": "p / t",
+   "text": "Pruneau cuit, pruneau cru.",
+   "order": 3
+  },
+  {
+   "id": "en-t1",
+   "lang": "en",
+   "sound": "s / sh",
+   "text": "She sells seashells by the seashore.",
+   "order": 0
+  },
+  {
+   "id": "en-t2",
+   "lang": "en",
+   "sound": "r / l",
+   "text": "Red lorry, yellow lorry.",
+   "order": 1
+  },
+  {
+   "id": "en-t3",
+   "lang": "en",
+   "sound": "p",
+   "text": "Peter Piper picked a peck of pickled peppers.",
+   "order": 2
+  },
+  {
+   "id": "en-t4",
+   "lang": "en",
+   "sound": "th",
+   "text": "Three thin things think.",
+   "order": 3
+  }
+ ],
+ "topics": [
+  {
+   "id": "fr-s1",
+   "lang": "fr",
+   "title": "Présente-toi",
+   "sticker": "star",
+   "helpers": [
+    "Comment tu t’appelles ?",
+    "Quel âge as-tu ?",
+    "Qu’est-ce que tu aimes faire ?"
+   ],
+   "order": 0
+  },
+  {
+   "id": "fr-s2",
+   "lang": "fr",
+   "title": "Ton animal préféré",
+   "sticker": "dog",
+   "helpers": [
+    "Quel animal ?",
+    "À quoi il ressemble ?",
+    "Pourquoi tu l’aimes ?"
+   ],
+   "order": 1
+  },
+  {
+   "id": "fr-s3",
+   "lang": "fr",
+   "title": "Ta journée",
+   "sticker": "home",
+   "helpers": [
+    "Qu’as-tu fait ce matin ?",
+    "Avec qui ?",
+    "Qu’as-tu préféré ?"
+   ],
+   "order": 2
+  },
+  {
+   "id": "fr-s4",
+   "lang": "fr",
+   "title": "Ton plat préféré",
+   "sticker": "bread",
+   "helpers": [
+    "Quel plat ?",
+    "Qui le prépare ?",
+    "Quel goût il a ?"
+   ],
+   "order": 3
+  },
+  {
+   "id": "en-s1",
+   "lang": "en",
+   "title": "Introduce yourself",
+   "sticker": "star",
+   "helpers": [
+    "What is your name?",
+    "How old are you?",
+    "What do you like?"
+   ],
+   "order": 0
+  },
+  {
+   "id": "en-s2",
+   "lang": "en",
+   "title": "Your favourite animal",
+   "sticker": "dog",
+   "helpers": [
+    "Which animal?",
+    "What does it look like?",
+    "Why do you like it?"
+   ],
+   "order": 1
+  },
+  {
+   "id": "en-s3",
+   "lang": "en",
+   "title": "Your day",
+   "sticker": "home",
+   "helpers": [
+    "What did you do this morning?",
+    "Who were you with?",
+    "What did you like best?"
+   ],
+   "order": 2
+  },
+  {
+   "id": "en-s4",
+   "lang": "en",
+   "title": "Your favourite food",
+   "sticker": "bread",
+   "helpers": [
+    "Which food?",
+    "Who cooks it?",
+    "How does it taste?"
+   ],
+   "order": 3
+  }
+ ],
+ "conversations": [
+  {
+   "id": "fr-c1",
+   "lang": "fr",
+   "title": "Bonjour Lekki !",
+   "sticker": "star",
+   "bye": "Au revoir, {name} ! À bientôt !",
+   "turns": [
+    {
+     "say": "Bonjour ! Je suis Lekki. Comment tu t’appelles ?",
+     "expect": {
+      "type": "name"
+     },
+     "hint": "Je m’appelle …",
+     "react": "Enchanté, {name} !"
+    },
+    {
+     "say": "Quel âge as-tu ?",
+     "expect": {
+      "type": "number"
+     },
+     "hint": "J’ai sept ans.",
+     "react": "{age} ans ! C’est un bel âge."
+    },
+    {
+     "say": "Tu aimes les animaux ?",
+     "expect": {
+      "type": "yesno"
+     },
+     "hint": "Oui, j’aime les animaux.",
+     "react": [
+      "Moi aussi ! J’adore les poissons.",
+      "Pas grave ! Moi, j’aime les plantes."
+     ]
+    }
+   ],
+   "order": 0
+  },
+  {
+   "id": "fr-c2",
+   "lang": "fr",
+   "title": "Les couleurs",
+   "sticker": "cBlue",
+   "bye": "Tu connais bien tes couleurs !",
+   "turns": [
+    {
+     "say": "Quelle est ta couleur préférée ?",
+     "expect": {
+      "type": "choice",
+      "slot": "color",
+      "options": {
+       "rouge": [
+        "rouge"
+       ],
+       "bleu": [
+        "bleu",
+        "bleue"
+       ],
+       "jaune": [
+        "jaune"
+       ],
+       "vert": [
+        "vert",
+        "verte"
+       ],
+       "rose": [
+        "rose"
+       ],
+       "orange": [
+        "orange"
+       ],
+       "violet": [
+        "violet",
+        "violette"
+       ],
+       "noir": [
+        "noir",
+        "noire"
+       ],
+       "blanc": [
+        "blanc",
+        "blanche"
+       ]
+      }
+     },
+     "hint": "Ma couleur préférée, c’est le bleu.",
+     "react": "Le {color} ! J’aime aussi le {color}."
+    },
+    {
+     "say": "De quelle couleur est le ciel ?",
+     "expect": {
+      "type": "words",
+      "any": [
+       "bleu",
+       "bleue"
+      ]
+     },
+     "hint": "Le ciel est bleu.",
+     "react": "Oui ! Le ciel est bleu."
+    },
+    {
+     "say": "Et de quelle couleur est une banane ?",
+     "expect": {
+      "type": "words",
+      "any": [
+       "jaune"
+      ]
+     },
+     "hint": "Une banane est jaune.",
+     "react": "Bravo ! Une banane est jaune."
+    }
+   ],
+   "order": 1
+  },
+  {
+   "id": "fr-c3",
+   "lang": "fr",
+   "title": "À table",
+   "sticker": "apple",
+   "bye": "Bon appétit !",
+   "turns": [
+    {
+     "say": "Tu as faim ?",
+     "expect": {
+      "type": "yesno"
+     },
+     "hint": "Oui, j’ai faim.",
+     "react": [
+      "Moi aussi ! On mange ?",
+      "D’accord, plus tard alors."
+     ]
+    },
+    {
+     "say": "Qu’est-ce que tu veux manger ?",
+     "expect": {
+      "type": "choice",
+      "slot": "food",
+      "options": {
+       "du riz": [
+        "riz"
+       ],
+       "du pain": [
+        "pain"
+       ],
+       "du poisson": [
+        "poisson"
+       ],
+       "du poulet": [
+        "poulet"
+       ],
+       "des pommes": [
+        "pomme",
+        "pommes"
+       ],
+       "des bananes": [
+        "banane",
+        "bananes"
+       ],
+       "de la pizza": [
+        "pizza"
+       ],
+       "des œufs": [
+        "oeuf",
+        "oeufs"
+       ],
+       "du gâteau": [
+        "gateau"
+       ]
+      }
+     },
+     "hint": "Je veux du riz.",
+     "react": "Miam, {food} ! C’est bon !"
+    },
+    {
+     "say": "Tu aimes le lait ?",
+     "expect": {
+      "type": "yesno"
+     },
+     "hint": "Oui, j’aime le lait.",
+     "react": [
+      "Le lait, c’est bon pour grandir !",
+      "L’eau, c’est très bien aussi !"
+     ]
+    }
+   ],
+   "order": 2
+  },
+  {
+   "id": "fr-c4",
+   "lang": "fr",
+   "title": "Comment ça va ?",
+   "sticker": "heart",
+   "bye": "À très vite !",
+   "turns": [
+    {
+     "say": "Comment ça va aujourd’hui ?",
+     "expect": {
+      "type": "choice",
+      "slot": "mood",
+      "options": {
+       "bien": [
+        "bien",
+        "super",
+        "content",
+        "contente",
+        "heureux",
+        "heureuse",
+        "ca va"
+       ],
+       "fatigué": [
+        "fatigue",
+        "fatiguee"
+       ],
+       "triste": [
+        "triste",
+        "pas bien",
+        "mal"
+       ]
+      }
+     },
+     "hint": "Ça va bien, merci.",
+     "react": "Tu te sens {mood}. Merci de me le dire."
+    },
+    {
+     "say": "Qu’est-ce que tu aimes faire ?",
+     "expect": {
+      "type": "free"
+     },
+     "hint": "J’aime jouer au foot.",
+     "react": "Ça a l’air amusant !"
+    },
+    {
+     "say": "Tu peux me dire au revoir ?",
+     "expect": {
+      "type": "words",
+      "any": [
+       "au revoir",
+       "salut",
+       "bye",
+       "a bientot"
+      ]
+     },
+     "hint": "Au revoir, Lekki !",
+     "react": "Au revoir, mon ami !"
+    }
+   ],
+   "order": 3
+  },
+  {
+   "id": "en-c1",
+   "lang": "en",
+   "title": "Hello Lekki!",
+   "sticker": "star",
+   "bye": "Goodbye, {name}! See you soon!",
+   "turns": [
+    {
+     "say": "Hello! I'm Lekki. What's your name?",
+     "expect": {
+      "type": "name"
+     },
+     "hint": "My name is …",
+     "react": "Nice to meet you, {name}!"
+    },
+    {
+     "say": "How old are you?",
+     "expect": {
+      "type": "number"
+     },
+     "hint": "I'm seven.",
+     "react": "{age}! That is a great age."
+    },
+    {
+     "say": "Do you like animals?",
+     "expect": {
+      "type": "yesno"
+     },
+     "hint": "Yes, I do.",
+     "react": [
+      "Me too! I love fish.",
+      "That's okay! I like plants."
+     ]
+    }
+   ],
+   "order": 0
+  },
+  {
+   "id": "en-c2",
+   "lang": "en",
+   "title": "Colours",
+   "sticker": "cBlue",
+   "bye": "You know your colours! Well done!",
+   "turns": [
+    {
+     "say": "What's your favourite colour?",
+     "expect": {
+      "type": "choice",
+      "slot": "color",
+      "options": {
+       "red": [
+        "red"
+       ],
+       "blue": [
+        "blue"
+       ],
+       "yellow": [
+        "yellow"
+       ],
+       "green": [
+        "green"
+       ],
+       "pink": [
+        "pink"
+       ],
+       "orange": [
+        "orange"
+       ],
+       "purple": [
+        "purple"
+       ],
+       "black": [
+        "black"
+       ],
+       "white": [
+        "white"
+       ]
+      }
+     },
+     "hint": "My favourite colour is blue.",
+     "react": "{color}! I love {color} too."
+    },
+    {
+     "say": "What colour is the sky?",
+     "expect": {
+      "type": "words",
+      "any": [
+       "blue"
+      ]
+     },
+     "hint": "The sky is blue.",
+     "react": "Yes! The sky is blue."
+    },
+    {
+     "say": "And what colour is a banana?",
+     "expect": {
+      "type": "words",
+      "any": [
+       "yellow"
+      ]
+     },
+     "hint": "A banana is yellow.",
+     "react": "Right! A banana is yellow."
+    }
+   ],
+   "order": 1
+  },
+  {
+   "id": "en-c3",
+   "lang": "en",
+   "title": "Lunch time",
+   "sticker": "apple",
+   "bye": "Enjoy your meal!",
+   "turns": [
+    {
+     "say": "Are you hungry?",
+     "expect": {
+      "type": "yesno"
+     },
+     "hint": "Yes, I am.",
+     "react": [
+      "Me too! Let’s eat.",
+      "Okay, maybe later."
+     ]
+    },
+    {
+     "say": "What do you want to eat?",
+     "expect": {
+      "type": "choice",
+      "slot": "food",
+      "options": {
+       "rice": [
+        "rice"
+       ],
+       "bread": [
+        "bread"
+       ],
+       "fish": [
+        "fish"
+       ],
+       "chicken": [
+        "chicken"
+       ],
+       "apples": [
+        "apple",
+        "apples"
+       ],
+       "bananas": [
+        "banana",
+        "bananas"
+       ],
+       "pizza": [
+        "pizza"
+       ],
+       "eggs": [
+        "egg",
+        "eggs"
+       ],
+       "cake": [
+        "cake"
+       ]
+      }
+     },
+     "hint": "I want rice.",
+     "react": "Mmm, {food}! Yummy!"
+    },
+    {
+     "say": "Do you like milk?",
+     "expect": {
+      "type": "yesno"
+     },
+     "hint": "Yes, I like milk.",
+     "react": [
+      "Milk is good for you!",
+      "Water is good too!"
+     ]
+    }
+   ],
+   "order": 2
+  },
+  {
+   "id": "en-c4",
+   "lang": "en",
+   "title": "How are you?",
+   "sticker": "heart",
+   "bye": "Talk to you soon!",
+   "turns": [
+    {
+     "say": "How are you today?",
+     "expect": {
+      "type": "choice",
+      "slot": "mood",
+      "options": {
+       "great": [
+        "good",
+        "great",
+        "fine",
+        "happy",
+        "well",
+        "okay",
+        "ok"
+       ],
+       "tired": [
+        "tired",
+        "sleepy"
+       ],
+       "sad": [
+        "sad",
+        "bad",
+        "not good"
+       ]
+      }
+     },
+     "hint": "I'm fine, thank you.",
+     "react": "You feel {mood}. Thank you for telling me."
+    },
+    {
+     "say": "What do you like to do?",
+     "expect": {
+      "type": "free"
+     },
+     "hint": "I like to play football.",
+     "react": "That sounds fun!"
+    },
+    {
+     "say": "Can you say goodbye to me?",
+     "expect": {
+      "type": "words",
+      "any": [
+       "bye",
+       "goodbye",
+       "see you"
+      ]
+     },
+     "hint": "Goodbye, Lekki!",
+     "react": "Goodbye, my friend!"
+    }
+   ],
+   "order": 3
+  }
+ ]
+}

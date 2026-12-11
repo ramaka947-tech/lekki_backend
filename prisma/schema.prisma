@@ -1,0 +1,299 @@
+// Lekki : schéma de base de données (PostgreSQL)
+// Principe de protection des mineurs : seul le parent a un compte (email + mot de passe).
+// L'enfant n'a qu'un prénom, un âge et un avatar. Aucune photo, aucun email d'enfant.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  PARENT
+  ADMIN
+}
+
+enum Lang {
+  fr
+  en
+}
+
+enum SpeakPeriod {
+  DAY
+  TOTAL
+}
+
+model Parent {
+  id             String   @id @default(cuid())
+  email          String   @unique
+  passwordHash   String
+  role           Role     @default(PARENT)
+  /// Code PIN de l'espace parents (haché)
+  pinHash        String?
+  dailyLimitMin  Int      @default(30)
+  weeklyReport   Boolean  @default(true)
+  /// Coordonnées facultatives (recherche et contact depuis l'admin)
+  firstName      String?
+  lastName       String?
+  phone          String?
+  /// "active" | "suspended" : un compte suspendu ne peut plus se connecter
+  status         String   @default("active")
+  lastLoginAt    DateTime?
+  createdAt      DateTime @default(now())
+  children       Child[]
+  subscription   Subscription?
+  payments       Payment[]
+  adminLogs      AdminLog[]
+}
+
+model Child {
+  id         String   @id @default(cuid())
+  parentId   String
+  parent     Parent   @relation(fields: [parentId], references: [id], onDelete: Cascade)
+  name       String
+  age        Int
+  avatar     String
+  /// Code secret en images (3 stickers dans l'ordre), haché : empêche un frère ou une sœur d'ouvrir ce profil
+  codeHash   String?
+  learnLang  Lang     @default(en)
+  uiLang     Lang     @default(fr)
+  seeds      Int      @default(0)
+  streak     Int      @default(0)
+  lastActiveDay String?
+  createdAt  DateTime @default(now())
+  words      WordStat[]
+  lessons    LessonDone[]
+  days       DailyActivity[]
+  oral       OralSession[]
+  events     LearningEvent[]
+
+  @@index([parentId])
+}
+
+/// Réussites et erreurs par mot : sert à montrer au parent où l'enfant bloque
+model WordStat {
+  childId  String
+  child    Child    @relation(fields: [childId], references: [id], onDelete: Cascade)
+  wordId   String
+  correct  Int      @default(0)
+  wrong    Int      @default(0)
+  lastSeen String
+
+  @@id([childId, wordId])
+}
+
+model LessonDone {
+  childId String
+  child   Child  @relation(fields: [childId], references: [id], onDelete: Cascade)
+  themeId String
+  count   Int    @default(0)
+
+  @@id([childId, themeId])
+}
+
+/// Une ligne par enfant et par jour : minutes jouées et essais « Parler »
+model DailyActivity {
+  childId     String
+  child       Child  @relation(fields: [childId], references: [id], onDelete: Cascade)
+  day         String // AAAA-MM-JJ
+  minutes     Int    @default(0)
+  speakTries  Int    @default(0)
+
+  @@id([childId, day])
+}
+
+/// Contenus pédagogiques : ajoutés depuis l'admin, sans toucher au code des écrans
+model Theme {
+  id        String  @id
+  order     Int
+  titleFr   String
+  titleEn   String
+  sticker   String
+  levelId   String?
+  level     Level?  @relation(fields: [levelId], references: [id], onDelete: SetNull)
+  /// Brouillon (false) : invisible pour les enfants
+  published Boolean @default(true)
+  words     Word[]
+}
+
+model Word {
+  id        String  @id
+  themeId   String
+  theme     Theme   @relation(fields: [themeId], references: [id], onDelete: Cascade)
+  order     Int     @default(0)
+  textFr    String
+  textEn    String
+  sticker   String
+  exampleFr String?
+  exampleEn String?
+  /// Image ou son importés depuis l'admin (sinon le sticker et la voix du navigateur)
+  imageUrl  String?
+  audioUrl  String?
+
+  @@index([themeId])
+}
+
+/// Réglages fixés par l'admin : une seule ligne (id = 1)
+model AppRules {
+  id               Int         @id @default(1)
+  monthlyPrice     Int         @default(0) // FCFA
+  yearlyPrice      Int         @default(0) // FCFA
+  freeThemes       Int         @default(3)
+  freeSpeakTries   Int         @default(3)
+  speakPeriod      SpeakPeriod @default(DAY)
+  trialDays        Int         @default(7)
+  dailyGoalWords   Int         @default(5)
+  payWave          Boolean     @default(true)
+  payOrangeMoney   Boolean     @default(true)
+  payCard          Boolean     @default(true)
+  updatedAt        DateTime    @updatedAt
+}
+
+/// Préparé pour le paiement (étape suivante : agrégateur Wave / Orange Money / carte)
+model Subscription {
+  id          String    @id @default(cuid())
+  parentId    String    @unique
+  parent      Parent    @relation(fields: [parentId], references: [id], onDelete: Cascade)
+  plan        String    // "monthly" | "yearly"
+  status      String    // "trial" | "active" | "expired"
+  expiresAt   DateTime?
+  createdAt   DateTime  @default(now())
+}
+
+/// Une tentative de paiement (PayTech : Wave, Orange Money, carte)
+model Payment {
+  id            String    @id @default(cuid())
+  parentId      String
+  parent        Parent    @relation(fields: [parentId], references: [id], onDelete: Cascade)
+  plan          String    // "monthly" | "yearly"
+  method        String    // "wave" | "orange_money" | "card"
+  amount        Int       // FCFA
+  status        String    @default("pending") // "pending" | "paid" | "failed"
+  providerToken String?
+  createdAt     DateTime  @default(now())
+  paidAt        DateTime?
+
+  @@index([parentId])
+}
+
+/// Séance « Bien parler » : lecture à voix haute, articulation, petit discours, répétition
+model OralSession {
+  id        String   @id @default(cuid())
+  childId   String
+  child     Child    @relation(fields: [childId], references: [id], onDelete: Cascade)
+  kind      String   // "reading" | "twister" | "speech" | "repeat" | "conversation"
+  itemId    String
+  score     Int?     // % de mots bien prononcés
+  wpm       Int?     // mots par minute
+  fillers   Int      @default(0) // « euh », « bah »…
+  seconds   Int      @default(0)
+  day       String
+  createdAt DateTime @default(now())
+
+  @@index([childId, createdAt])
+}
+
+/// Historique daté de l'apprentissage : graphiques d'évolution et résultats des quiz
+model LearningEvent {
+  id        String   @id @default(cuid())
+  childId   String
+  child     Child    @relation(fields: [childId], references: [id], onDelete: Cascade)
+  /// "learn" | "quiz" | "spell" | "lesson" | "oral"
+  type      String
+  wordId    String?
+  themeId   String?
+  correct   Boolean?
+  score     Int?
+  createdAt DateTime @default(now())
+
+  @@index([childId, createdAt])
+  @@index([createdAt])
+}
+
+/// Langues proposées aux enfants
+model Language {
+  code    String  @id // "fr", "en"
+  name    String
+  enabled Boolean @default(true)
+  order   Int     @default(0)
+}
+
+/// Niveaux du parcours (Niveau 1, 2, 3…)
+model Level {
+  id          String  @id @default(cuid())
+  name        String
+  description String?
+  order       Int     @default(0)
+  themes      Theme[]
+}
+
+/// Textes de lecture à voix haute
+model ReadingText {
+  id        String  @id
+  lang      String
+  level     Int     @default(1)
+  title     String
+  sticker   String
+  text      String
+  order     Int     @default(0)
+  published Boolean @default(true)
+}
+
+/// Virelangues (articulation)
+model Twister {
+  id        String  @id
+  lang      String
+  sound     String
+  text      String
+  order     Int     @default(0)
+  published Boolean @default(true)
+}
+
+/// Sujets du petit discours
+model SpeechTopic {
+  id        String   @id
+  lang      String
+  title     String
+  sticker   String
+  helpers   String[]
+  order     Int      @default(0)
+  published Boolean  @default(true)
+}
+
+/// Conversations guidées avec Lekki (les tours de parole sont stockés en JSON)
+model Conversation {
+  id        String  @id
+  lang      String
+  title     String
+  sticker   String
+  bye       String
+  turns     Json
+  order     Int     @default(0)
+  published Boolean @default(true)
+}
+
+/// Fichiers importés depuis l'admin (images, sons)
+model Media {
+  id        String   @id @default(cuid())
+  filename  String
+  mime      String
+  size      Int
+  url       String
+  data      Bytes?
+  createdAt DateTime @default(now())
+}
+
+/// Journal des actions des administrateurs (protection des données des familles)
+model AdminLog {
+  id        String   @id @default(cuid())
+  adminId   String
+  admin     Parent   @relation(fields: [adminId], references: [id], onDelete: Cascade)
+  action    String
+  target    String?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}

@@ -1,0 +1,804 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Lekki\lekki_backend\.npmrc
+5 silly config load:file:C:\Users\Admin\.npmrc
+6 silly config load:file:C:\Users\Admin\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:D:\Lekki\lekki_backend\npm-cache\_logs\2026-12-06T22_45_34_041Z-
+10 verbose logfile D:\Lekki\lekki_backend\npm-cache\_logs\2026-12-06T22_45_34_041Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @types/multer@^2.3.0
+16 silly packumentCache full:https://registry.npmjs.org/@types%2fmulter cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/@types%2fmulter 4396ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@types%2fmulter set size:undefined disposed:false
+19 silly placeDep ROOT @types/multer@2.3.0 OK for: lekki-backend@0.1.0 want: ^2.3.0
+20 silly reify moves {}
+21 silly audit bulk request {
+21 silly audit   '@angular-devkit/core': [ '17.3.11' ],
+21 silly audit   rxjs: [ '7.8.1', '7.8.2' ],
+21 silly audit   '@angular-devkit/schematics': [ '17.3.11' ],
+21 silly audit   '@angular-devkit/schematics-cli': [ '17.3.11' ],
+21 silly audit   chalk: [ '5.6.2', '4.1.2' ],
+21 silly audit   'cli-width': [ '4.1.0', '3.0.0' ],
+21 silly audit   inquirer: [ '9.2.15', '8.2.6' ],
+21 silly audit   'mute-stream': [ '1.0.0', '0.0.8' ],
+21 silly audit   'run-async': [ '3.0.0', '2.4.1' ],
+21 silly audit   '@babel/code-frame': [ '7.29.17' ],
+21 silly audit   '@babel/helper-validator-identifier': [ '7.29.17' ],
+21 silly audit   '@borewit/text-codec': [ '0.2.3' ],
+21 silly audit   '@colors/colors': [ '1.5.0' ],
+21 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+21 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+21 silly audit   'ansi-regex': [ '6.6.0', '5.0.1' ],
+21 silly audit   'ansi-styles': [ '6.2.3', '4.3.0' ],
+21 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+21 silly audit   'string-width': [ '5.1.2', '4.2.3' ],
+21 silly audit   'strip-ansi': [ '7.2.0', '6.0.1' ],
+21 silly audit   'wrap-ansi': [ '8.1.0', '6.2.0', '7.0.0' ],
+21 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+21 silly audit   '@jridgewell/trace-mapping': [ '0.3.31', '0.3.9' ],
+21 silly audit   '@jridgewell/resolve-uri': [ '3.1.3' ],
+21 silly audit   '@jridgewell/source-map': [ '0.3.11' ],
+21 silly audit   '@jridgewell/sourcemap-codec': [ '1.6.0' ],
+21 silly audit   '@ljharb/through': [ '2.3.14' ],
+21 silly audit   '@lukeed/csprng': [ '1.1.0' ],
+21 silly audit   '@nestjs/cli': [ '10.4.9' ],
+21 silly audit   typescript: [ '5.7.2', '5.9.3' ],
+21 silly audit   '@nestjs/common': [ '10.4.22' ],
+21 silly audit   '@nestjs/config': [ '3.3.0' ],
+21 silly audit   dotenv: [ '16.4.5', '18.0.10' ],
+21 silly audit   '@nestjs/core': [ '10.4.22' ],
+21 silly audit   '@nestjs/jwt': [ '10.2.0' ],
+21 silly audit   '@nestjs/platform-express': [ '10.4.22' ],
+21 silly audit   '@nestjs/schematics': [ '10.2.3' ],
+21 silly audit   'jsonc-parser': [ '3.3.1', '3.2.1' ],
+21 silly audit   '@nuxtjs/opencollective': [ '0.3.2' ],
+21 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+21 silly audit   '@prisma/client': [ '5.22.0' ],
+21 silly audit   '@prisma/debug': [ '5.22.0' ],
+21 silly audit   '@prisma/engines': [ '5.22.0' ],
+21 silly audit   '@prisma/engines-version': [ '5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2' ],
+21 silly audit   '@prisma/fetch-engine': [ '5.22.0' ],
+21 silly audit   '@prisma/get-platform': [ '5.22.0' ],
+21 silly audit   '@tokenizer/inflate': [ '0.2.7' ],
+21 silly audit   debug: [ '4.4.3', '2.6.9' ],
+21 silly audit   ms: [ '2.1.3', '2.0.0' ],
+21 silly audit   '@tokenizer/token': [ '0.3.0' ],
+21 silly audit   '@tsconfig/node10': [ '1.0.14' ],
+21 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+21 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+21 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+21 silly audit   '@types/bcryptjs': [ '2.4.6' ],
+21 silly audit   '@types/body-parser': [ '2.2.0' ],
+21 silly audit   '@types/connect': [ '3.4.38' ],
+21 silly audit   '@types/eslint': [ '9.6.1' ],
+21 silly audit   '@types/eslint-scope': [ '3.7.7' ],
+21 silly audit   '@types/estree': [ '1.0.11' ],
+21 silly audit   '@types/express': [ '4.17.25' ],
+21 silly audit   '@types/express-serve-static-core': [ '4.19.9' ],
+21 silly audit   '@types/http-errors': [ '2.0.5' ],
+21 silly audit   '@types/json-schema': [ '7.0.15' ],
+21 silly audit   '@types/jsonwebtoken': [ '9.0.5' ],
+21 silly audit   '@types/mime': [ '1.3.5' ],
+21 silly audit   '@types/node': [ '20.19.43' ],
+21 silly audit   '@types/qs': [ '6.15.1' ],
+21 silly audit   '@types/range-parser': [ '1.2.7' ],
+21 silly audit   '@types/send': [ '1.2.1', '0.17.6' ],
+21 silly audit   '@types/serve-static': [ '1.15.10' ],
+21 silly audit   '@types/validator': [ '13.15.11' ],
+21 silly audit   '@webassemblyjs/ast': [ '1.14.1' ],
+21 silly audit   '@webassemblyjs/floating-point-hex-parser': [ '1.13.2' ],
+21 silly audit   '@webassemblyjs/helper-api-error': [ '1.13.2' ],
+21 silly audit   '@webassemblyjs/helper-buffer': [ '1.14.1' ],
+21 silly audit   '@webassemblyjs/helper-numbers': [ '1.13.2' ],
+21 silly audit   '@webassemblyjs/helper-wasm-bytecode': [ '1.13.2' ],
+21 silly audit   '@webassemblyjs/helper-wasm-section': [ '1.14.1' ],
+21 silly audit   '@webassemblyjs/ieee754': [ '1.13.2' ],
+21 silly audit   '@webassemblyjs/leb128': [ '1.13.2' ],
+21 silly audit   '@webassemblyjs/utf8': [ '1.13.2' ],
+21 silly audit   '@webassemblyjs/wasm-edit': [ '1.14.1' ],
+21 silly audit   '@webassemblyjs/wasm-gen': [ '1.14.1' ],
+21 silly audit   '@webassemblyjs/wasm-opt': [ '1.14.1' ],
+21 silly audit   '@webassemblyjs/wasm-parser': [ '1.14.1' ],
+21 silly audit   '@webassemblyjs/wast-printer': [ '1.14.1' ],
+21 silly audit   '@xtuc/ieee754': [ '1.2.0' ],
+21 silly audit   '@xtuc/long': [ '4.2.2' ],
+21 silly audit   accepts: [ '1.3.8' ],
+21 silly audit   acorn: [ '8.19.0' ],
+21 silly audit   'acorn-walk': [ '8.3.5' ],
+21 silly audit   ajv: [ '8.12.0', '6.15.0', '8.20.0' ],
+21 silly audit   'ajv-formats': [ '2.1.1', '3.0.1' ],
+21 silly audit   'ajv-keywords': [ '5.1.0', '3.5.2' ],
+21 silly audit   'ansi-colors': [ '4.1.3' ],
+21 silly audit   'ansi-escapes': [ '4.3.2' ],
+21 silly audit   anymatch: [ '3.1.3' ],
+21 silly audit   picomatch: [ '2.3.2', '4.0.1' ],
+21 silly audit   'append-field': [ '1.0.0' ],
+21 silly audit   arg: [ '4.1.3' ],
+21 silly audit   argparse: [ '2.0.1' ],
+21 silly audit   'array-flatten': [ '1.1.1' ],
+21 silly audit   'array-timsort': [ '1.0.3' ],
+21 silly audit   'balanced-match': [ '1.0.2' ],
+21 silly audit   'base64-js': [ '1.5.1' ],
+21 silly audit   'baseline-browser-mapping': [ '2.11.42' ],
+21 silly audit   bcryptjs: [ '2.4.3' ],
+21 silly audit   'binary-extensions': [ '2.3.0' ],
+21 silly audit   bl: [ '4.1.0' ],
+21 silly audit   'body-parser': [ '1.20.4' ],
+21 silly audit   'brace-expansion': [ '1.1.22', '2.1.8' ],
+21 silly audit   braces: [ '3.0.3' ],
+21 silly audit   browserslist: [ '4.29.6' ],
+21 silly audit   buffer: [ '5.7.1' ],
+21 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+21 silly audit   'buffer-from': [ '1.1.2' ],
+21 silly audit   busboy: [ '1.6.0' ],
+21 silly audit   bytes: [ '3.1.2' ],
+21 silly audit   'call-bind': [ '1.0.9' ],
+21 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+21 silly audit   'call-bound': [ '1.0.4' ],
+21 silly audit   callsites: [ '3.1.0' ],
+21 silly audit   'caniuse-lite': [ '1.0.30001830' ],
+21 silly audit   chardet: [ '0.7.0' ],
+21 silly audit   chokidar: [ '3.6.0' ],
+21 silly audit   'chrome-trace-event': [ '1.0.4' ],
+21 silly audit   'class-transformer': [ '0.5.1' ],
+21 silly audit   'class-validator': [ '0.14.4' ],
+21 silly audit   'cli-cursor': [ '3.1.0' ],
+21 silly audit   'cli-spinners': [ '2.9.2' ],
+21 silly audit   'cli-table3': [ '0.6.5' ],
+21 silly audit   clone: [ '1.0.4' ],
+21 silly audit   'color-convert': [ '2.0.1' ],
+21 silly audit   'color-name': [ '1.1.4' ],
+21 silly audit   commander: [ '4.1.1', '2.20.3' ],
+21 silly audit   'comment-json': [ '4.2.5' ],
+21 silly audit   'concat-map': [ '0.0.1' ],
+21 silly audit   'concat-stream': [ '2.0.0' ],
+21 silly audit   consola: [ '2.15.3' ],
+21 silly audit   'content-disposition': [ '0.5.4' ],
+21 silly audit   'content-type': [ '1.0.5' ],
+21 silly audit   cookie: [ '0.7.2' ],
+21 silly audit   'cookie-signature': [ '1.0.7' ],
+21 silly audit   'core-util-is': [ '1.0.3' ],
+21 silly audit   cors: [ '2.8.5' ],
+21 silly audit   cosmiconfig: [ '8.3.6' ],
+21 silly audit   'create-require': [ '1.1.1' ],
+21 silly audit   'cross-spawn': [ '7.1.2' ],
+21 silly audit   deepmerge: [ '4.3.1' ],
+21 silly audit   defaults: [ '1.0.4' ],
+21 silly audit   'define-data-property': [ '1.1.4' ],
+21 silly audit   depd: [ '2.0.0' ],
+21 silly audit   destroy: [ '1.2.0' ],
+21 silly audit   diff: [ '4.0.4' ],
+21 silly audit   'dotenv-expand': [ '10.0.0' ],
+21 silly audit   'dunder-proto': [ '1.0.1' ],
+21 silly audit   eastasianwidth: [ '0.2.0' ],
+21 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+21 silly audit   'ee-first': [ '1.1.1' ],
+21 silly audit   'electron-to-chromium': [ '1.5.501' ],
+21 silly audit   encodeurl: [ '2.0.3' ],
+21 silly audit   'enhanced-resolve': [ '5.27.2' ],
+21 silly audit   'error-ex': [ '1.3.4' ],
+21 silly audit   'es-define-property': [ '1.0.1' ],
+21 silly audit   'es-errors': [ '1.3.0' ],
+21 silly audit   'es-module-lexer': [ '1.7.0' ],
+21 silly audit   'es-object-atoms': [ '1.1.2' ],
+21 silly audit   escalade: [ '3.2.0' ],
+21 silly audit   'escape-html': [ '1.0.3' ],
+21 silly audit   'escape-string-regexp': [ '1.0.5' ],
+21 silly audit   'eslint-scope': [ '5.1.1' ],
+21 silly audit   esprima: [ '4.0.1' ],
+21 silly audit   esrecurse: [ '4.3.0' ],
+21 silly audit   estraverse: [ '5.3.0', '4.3.0' ],
+21 silly audit   etag: [ '1.8.1' ],
+21 silly audit   events: [ '3.3.0' ],
+21 silly audit   express: [ '4.22.1' ],
+21 silly audit   'path-to-regexp': [ '0.1.13', '3.3.0' ],
+21 silly audit   'external-editor': [ '3.1.0' ],
+21 silly audit   'fast-deep-equal': [ '3.1.3' ],
+21 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+21 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+21 silly audit   'fast-uri': [ '3.1.9' ],
+21 silly audit   fflate: [ '0.8.3' ],
+21 silly audit   figures: [ '3.2.0' ],
+21 silly audit   'file-type': [ '20.4.1' ],
+21 silly audit   'fill-range': [ '7.1.1' ],
+21 silly audit   finalhandler: [ '1.3.2' ],
+21 silly audit   'foreground-child': [ '3.3.1' ],
+21 silly audit   'fork-ts-checker-webpack-plugin': [ '9.0.2' ],
+21 silly audit   forwarded: [ '0.2.0' ],
+21 silly audit   fresh: [ '0.5.2' ],
+21 silly audit   'fs-extra': [ '10.1.0' ],
+21 silly audit   'fs-monkey': [ '1.1.0' ],
+21 silly audit   fsevents: [ '2.3.3' ],
+21 silly audit   'function-bind': [ '1.1.2' ],
+21 silly audit   'get-intrinsic': [ '1.3.0' ],
+21 silly audit   'get-proto': [ '1.0.1' ],
+21 silly audit   glob: [ '10.4.5' ],
+21 silly audit   'glob-parent': [ '5.1.2' ],
+21 silly audit   'glob-to-regexp': [ '0.4.1' ],
+21 silly audit   minimatch: [ '9.0.9', '3.1.5' ],
+21 silly audit   gopd: [ '1.2.0' ],
+21 silly audit   'graceful-fs': [ '4.2.12' ],
+21 silly audit   'has-flag': [ '4.0.0' ],
+21 silly audit   'has-own-prop': [ '2.0.0' ],
+21 silly audit   'has-property-descriptors': [ '1.0.2' ],
+21 silly audit   'has-symbols': [ '1.1.0' ],
+21 silly audit   hasown: [ '2.0.4' ],
+21 silly audit   'http-errors': [ '2.0.1' ],
+21 silly audit   'iconv-lite': [ '0.4.24' ],
+21 silly audit   ieee754: [ '1.2.1' ],
+21 silly audit   'import-fresh': [ '3.3.1' ],
+21 silly audit   inherits: [ '2.0.4' ],
+21 silly audit   'ipaddr.js': [ '1.9.1' ],
+21 silly audit   'is-arrayish': [ '0.2.1' ],
+21 silly audit   'is-binary-path': [ '2.1.0' ],
+21 silly audit   'is-extglob': [ '2.1.1' ],
+21 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+21 silly audit   'is-glob': [ '4.0.3' ],
+21 silly audit   'is-interactive': [ '1.0.0' ],
+21 silly audit   'is-number': [ '7.0.0' ],
+21 silly audit   'is-unicode-supported': [ '0.1.0' ],
+21 silly audit   isexe: [ '2.0.0' ],
+21 silly audit   iterare: [ '1.2.1' ],
+21 silly audit   jackspeak: [ '3.4.3' ],
+21 silly audit   'jest-worker': [ '27.5.1' ],
+21 silly audit   'supports-color': [ '8.1.1', '7.2.0' ],
+21 silly audit   'js-tokens': [ '4.0.0' ],
+21 silly audit   'js-yaml': [ '4.3.2' ],
+21 silly audit   'json-parse-even-better-errors': [ '2.3.1' ],
+21 silly audit   'json-schema-traverse': [ '1.0.0', '0.4.1' ],
+21 silly audit   json5: [ '2.2.3' ],
+21 silly audit   jsonfile: [ '6.2.1' ],
+21 silly audit   jsonwebtoken: [ '9.0.2' ],
+21 silly audit   jwa: [ '1.4.2' ],
+21 silly audit   jws: [ '3.2.3' ],
+21 silly audit   'libphonenumber-js': [ '1.13.18' ],
+21 silly audit   'lines-and-columns': [ '1.2.4' ],
+21 silly audit   'loader-runner': [ '4.3.2' ],
+21 silly audit   lodash: [ '4.17.21' ],
+21 silly audit   'lodash.includes': [ '4.3.0' ],
+21 silly audit   'lodash.isboolean': [ '3.0.3' ],
+21 silly audit   'lodash.isinteger': [ '4.0.4' ],
+21 silly audit   'lodash.isnumber': [ '3.0.3' ],
+21 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+21 silly audit   'lodash.isstring': [ '4.0.1' ],
+21 silly audit   'lodash.once': [ '4.1.1' ],
+21 silly audit   'log-symbols': [ '4.1.0' ],
+21 silly audit   'lru-cache': [ '10.4.3' ],
+21 silly audit   'magic-string': [ '0.30.8' ],
+21 silly audit   'make-error': [ '1.3.6' ],
+21 silly audit   'math-intrinsics': [ '1.1.0' ],
+21 silly audit   'media-typer': [ '0.3.0' ],
+21 silly audit   memfs: [ '3.5.3' ],
+21 silly audit   'merge-descriptors': [ '1.0.3' ],
+21 silly audit   'merge-stream': [ '2.0.0' ],
+21 silly audit   methods: [ '1.1.2' ],
+21 silly audit   mime: [ '1.6.0' ],
+21 silly audit   'mime-db': [ '1.52.0' ],
+21 silly audit   'mime-types': [ '2.1.35' ],
+21 silly audit   'mimic-fn': [ '2.1.0' ],
+21 silly audit   minimist: [ '1.2.8' ],
+21 silly audit   minipass: [ '7.1.3' ],
+21 silly audit   mkdirp: [ '0.5.6' ],
+21 silly audit   multer: [ '2.0.2' ],
+21 silly audit   negotiator: [ '0.6.3' ],
+21 silly audit   'neo-async': [ '2.6.2' ],
+21 silly audit   'node-abort-controller': [ '3.1.1' ],
+21 silly audit   'node-emoji': [ '1.11.0' ],
+21 silly audit   'node-fetch': [ '2.7.0' ],
+21 silly audit   'node-releases': [ '2.0.67' ],
+21 silly audit   'normalize-path': [ '3.0.0' ],
+21 silly audit   'object-assign': [ '4.1.1' ],
+21 silly audit   'object-inspect': [ '1.14.0' ],
+21 silly audit   'on-finished': [ '2.4.2' ],
+21 silly audit   onetime: [ '5.1.2' ],
+21 silly audit   ora: [ '5.4.1' ],
+21 silly audit   'os-tmpdir': [ '1.0.2' ],
+21 silly audit   'package-json-from-dist': [ '1.0.1' ],
+21 silly audit   'parent-module': [ '1.0.1' ],
+21 silly audit   'parse-json': [ '5.2.0' ],
+21 silly audit   parseurl: [ '1.3.3' ],
+21 silly audit   'path-key': [ '3.1.1' ],
+21 silly audit   'path-scurry': [ '1.11.1' ],
+21 silly audit   'path-type': [ '4.0.0' ],
+21 silly audit   picocolors: [ '1.1.1' ],
+21 silly audit   pluralize: [ '8.0.0' ],
+21 silly audit   prisma: [ '5.22.0' ],
+21 silly audit   'proxy-addr': [ '2.0.8' ],
+21 silly audit   punycode: [ '2.3.1' ],
+21 silly audit   qs: [ '6.14.3' ],
+21 silly audit   'range-parser': [ '1.2.1' ],
+21 silly audit   'raw-body': [ '2.5.3' ],
+21 silly audit   'readable-stream': [ '3.6.2' ],
+21 silly audit   readdirp: [ '3.6.0' ],
+21 silly audit   'reflect-metadata': [ '0.2.2' ],
+21 silly audit   'repeat-string': [ '1.6.1' ],
+21 silly audit   'require-from-string': [ '2.0.2' ],
+21 silly audit   'resolve-from': [ '4.0.0' ],
+21 silly audit   'restore-cursor': [ '3.1.0' ],
+21 silly audit   'signal-exit': [ '3.0.7', '4.1.0' ],
+21 silly audit   'safe-buffer': [ '5.2.1' ],
+21 silly audit   'safer-buffer': [ '2.1.2' ],
+21 silly audit   'schema-utils': [ '3.3.0', '4.8.6' ],
+21 silly audit   semver: [ '7.8.6' ],
+21 silly audit   send: [ '0.19.2' ],
+21 silly audit   'serve-static': [ '1.16.3' ],
+21 silly audit   'set-function-length': [ '1.2.2' ],
+21 silly audit   setprototypeof: [ '1.2.0' ],
+21 silly audit   'shebang-command': [ '2.0.0' ],
+21 silly audit   'shebang-regex': [ '3.0.0' ],
+21 silly audit   'side-channel': [ '1.1.1' ],
+21 silly audit   'side-channel-list': [ '1.0.1' ],
+21 silly audit   'side-channel-map': [ '1.0.1' ],
+21 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+21 silly audit   'source-map': [ '0.7.4', '0.6.1' ],
+21 silly audit   'source-map-support': [ '0.5.21' ],
+21 silly audit   statuses: [ '2.0.2' ],
+21 silly audit   streamsearch: [ '1.1.0' ],
+21 silly audit   string_decoder: [ '1.4.0' ],
+21 silly audit   'strip-bom': [ '3.0.0' ],
+21 silly audit   strtok3: [ '10.8.0' ],
+21 silly audit   'symbol-observable': [ '4.0.0' ],
+21 silly audit   tapable: [ '2.3.6' ],
+21 silly audit   terser: [ '5.51.4' ],
+21 silly audit   'terser-webpack-plugin': [ '5.6.1' ],
+21 silly audit   through: [ '2.3.8' ],
+21 silly audit   tmp: [ '0.0.33' ],
+21 silly audit   'to-regex-range': [ '5.0.1' ],
+21 silly audit   toidentifier: [ '1.0.1' ],
+21 silly audit   'token-types': [ '6.2.0' ],
+21 silly audit   tr46: [ '0.0.3' ],
+21 silly audit   'tree-kill': [ '1.2.2' ],
+21 silly audit   'ts-node': [ '10.9.2' ],
+21 silly audit   'tsconfig-paths': [ '4.2.0' ],
+21 silly audit   'tsconfig-paths-webpack-plugin': [ '4.2.0' ],
+21 silly audit   tslib: [ '2.8.1' ],
+21 silly audit   'type-fest': [ '0.21.3' ],
+21 silly audit   'type-is': [ '1.6.18' ],
+21 silly audit   typedarray: [ '0.0.6' ],
+21 silly audit   uid: [ '2.0.2' ],
+21 silly audit   'uint8array-extras': [ '1.6.0' ],
+21 silly audit   'undici-types': [ '6.21.0' ],
+21 silly audit   universalify: [ '2.0.1' ],
+21 silly audit   unpipe: [ '1.0.0' ],
+21 silly audit   'update-browserslist-db': [ '1.4.0' ],
+21 silly audit   'uri-js': [ '4.4.1' ],
+21 silly audit   'util-deprecate': [ '1.0.2' ],
+21 silly audit   'utils-merge': [ '1.0.1' ],
+21 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+21 silly audit   validator: [ '13.15.35' ],
+21 silly audit   vary: [ '1.1.2' ],
+21 silly audit   watchpack: [ '2.6.4' ],
+21 silly audit   wcwidth: [ '1.0.1' ],
+21 silly audit   'webidl-conversions': [ '3.0.1' ],
+21 silly audit   webpack: [ '5.97.1' ],
+21 silly audit   'webpack-node-externals': [ '3.0.0' ],
+21 silly audit   'webpack-sources': [ '3.7.1' ],
+21 silly audit   'whatwg-url': [ '5.0.0' ],
+21 silly audit   which: [ '2.0.2' ],
+21 silly audit   xtend: [ '4.0.2' ],
+21 silly audit   'yargs-parser': [ '21.1.1' ],
+21 silly audit   yn: [ '3.1.1' ],
+21 silly audit   '@types/multer': [ '2.3.0' ]
+21 silly audit }
+22 http cache @types/multer@https://registry.npmjs.org/@types/multer/-/multer-2.3.0.tgz 1ms (cache hit)
+23 silly tarball no local data for @types/multer@https://registry.npmjs.org/@types/multer/-/multer-2.3.0.tgz. Extracting by manifest.
+24 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 457ms
+25 silly audit report {
+25 silly audit report   '@nestjs/core': [
+25 silly audit report     {
+25 silly audit report       id: 1117063,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-36xv-jgw5-4q75',
+25 silly audit report       title: "@nestjs/core Improperly Neutralizes Special Elements in Output Used by a Downstream Component ('Injection')",
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '<=11.1.17',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   ajv: [
+25 silly audit report     {
+25 silly audit report       id: 1113715,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-2g4f-4pwh-qvx6',
+25 silly audit report       title: 'ajv has ReDoS when using `$data` option',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=7.0.0-alpha.0 <8.18.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   picomatch: [
+25 silly audit report     {
+25 silly audit report       id: 1115551,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-3v7f-55p6-f55p',
+25 silly audit report       title: 'Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.4',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1115554,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-c2c7-rcm5-vvqj',
+25 silly audit report       title: 'Picomatch has a ReDoS vulnerability via extglob quantifiers',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.4',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   'body-parser': [
+25 silly audit report     {
+25 silly audit report       id: 1123977,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-v422-hmwv-36x6',
+25 silly audit report       title: 'body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement',
+25 silly audit report       severity: 'low',
+25 silly audit report       vulnerable_versions: '<1.20.6',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1243073,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-27r3-jxmh-p828',
+25 silly audit report       title: 'body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '<1.20.9',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   'file-type': [
+25 silly audit report     {
+25 silly audit report       id: 1114301,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-5v7r-6r5c-r473',
+25 silly audit report       title: 'file-type affected by infinite loop in ASF parser on malformed input with zero-size sub-header',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=13.0.0 <21.3.1',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1114726,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-j47w-4g3g-c36v',
+25 silly audit report       title: 'file-type: ZIP Decompression Bomb DoS via [Content_Types].xml entry',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=20.0.0 <=21.3.1',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   glob: [
+25 silly audit report     {
+25 silly audit report       id: 1109842,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-5j98-mcp5-4vw2',
+25 silly audit report       title: 'glob CLI: Command injection via -c/--cmd executes matches with shell:true',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '>=10.2.0 <10.5.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1250742,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-3g3m-2fjr-6pw4',
+25 silly audit report       title: 'Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=9.0.0 <13.0.7',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1251594,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-c6wh-w8c3-cv3g',
+25 silly audit report       title: 'Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '<=14.0.5',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   minimatch: [
+25 silly audit report     {
+25 silly audit report       id: 1244623,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-g3hv-75wg-m249',
+25 silly audit report       title: 'minimatch has potential denial of service via globparts amplification',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=7.0.0 <11.0.1',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1251034,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-c859-jr93-m5j4',
+25 silly audit report       title: 'minimatch: minimatch.escape() output matches more or less than the literal input',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=7.4.0 <=11.0.7',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   lodash: [
+25 silly audit report     {
+25 silly audit report       id: 1115806,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-r5fr-rjxr-66jc',
+25 silly audit report       title: 'lodash vulnerable to Code Injection via `_.template` imports key names',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '>=4.0.0 <=4.17.23',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1244531,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-xxjr-mmjv-4gpg',
+25 silly audit report       title: 'Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=4.0.0 <=4.17.22',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   multer: [
+25 silly audit report     {
+25 silly audit report       id: 1113635,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-xf7r-hgr6-v32p',
+25 silly audit report       title: 'Multer vulnerable to Denial of Service via incomplete cleanup',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '<2.1.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1113636,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-v52c-386h-88mc',
+25 silly audit report       title: 'Multer vulnerable to Denial of Service via resource exhaustion',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '<2.1.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1113996,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-5528-5vmv-3xc2',
+25 silly audit report       title: 'Multer Vulnerable to Denial of Service via Uncontrolled Recursion',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '<2.1.1',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1121089,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-72gw-mp4g-v24j',
+25 silly audit report       title: 'Multer vulnerable to Denial of Service via deeply nested field names',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '>=1.0.0 <2.2.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1121091,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-3p4h-7m6x-2hcm',
+25 silly audit report       title: 'Multer vulnerable to Denial of Service via incomplete cleanup of aborted uploads',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=2.0.0-alpha.1 <2.2.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1193790,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-wc9g-mqfw-jrwm',
+25 silly audit report       title: 'multer vulnerable to Denial of Service via crafted multipart field names',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '<2.3.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1193792,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-qvfw-j98x-7q72',
+25 silly audit report       title: 'multer vulnerable to file size limit bypass via async fileFilter race condition',
+25 silly audit report       severity: 'low',
+25 silly audit report       vulnerable_versions: '<2.3.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1193793,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-535w-7cp7-47q4',
+25 silly audit report       title: 'multer vulnerable to Denial of Service via oversized array index in field names',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '<2.3.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1243083,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-q7qp-rjg7-q26m',
+25 silly audit report       title: 'multer vulnerable to Denial of Service via a pending asynchronous fileFilter after request teardown',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '>=2.0.0 <2.5.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   qs: [
+25 silly audit report     {
+25 silly audit report       id: 1158506,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-x5fp-wj9c-mxmx',
+25 silly audit report       title: 'qs array-limit bypass via bracket-key comma parsing',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=6.14.2 <=6.15.3',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1158507,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-4mjr-xmp4-gh2g',
+25 silly audit report       title: 'qs: Denial of Service via Attacker Controlled isBuffer',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=2.2.5 <6.16.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1119502,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-q8mj-m7cp-5q26',
+25 silly audit report       title: 'qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set',
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=6.11.1 <=6.15.1',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1243687,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-6pq8-jhm2-2vcw',
+25 silly audit report       title: "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+25 silly audit report       severity: 'moderate',
+25 silly audit report       vulnerable_versions: '>=6.7.0 <=6.16.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   tmp: [
+25 silly audit report     {
+25 silly audit report       id: 1109537,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-52f5-9888-hmc6',
+25 silly audit report       title: 'tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter',
+25 silly audit report       severity: 'low',
+25 silly audit report       vulnerable_versions: '<=0.2.3',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1120654,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-ph9p-34f9-6g65',
+25 silly audit report       title: 'tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape',
+25 silly audit report       severity: 'high',
+25 silly audit report       vulnerable_versions: '<0.2.6',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ],
+25 silly audit report   webpack: [
+25 silly audit report     {
+25 silly audit report       id: 1113041,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-8fgc-7cc6-rx7x',
+25 silly audit report       title: 'webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior',
+25 silly audit report       severity: 'low',
+25 silly audit report       vulnerable_versions: '>=5.49.0 <=5.104.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     },
+25 silly audit report     {
+25 silly audit report       id: 1113042,
+25 silly audit report       url: 'https://github.com/advisories/GHSA-38r7-794h-5758',
+25 silly audit report       title: 'webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects → SSRF + cache persistence',
+25 silly audit report       severity: 'low',
+25 silly audit report       vulnerable_versions: '>=5.49.0 <5.104.0',
+25 silly audit report       cwe: [Array],
+25 silly audit report       cvss: [Object]
+25 silly audit report     }
+25 silly audit report   ]
+25 silly audit report }
+26 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcore cache-miss
+27 silly packumentCache corgi:https://registry.npmjs.org/ajv cache-miss
+28 silly packumentCache corgi:https://registry.npmjs.org/picomatch cache-miss
+29 silly packumentCache corgi:https://registry.npmjs.org/body-parser cache-miss
+30 silly packumentCache corgi:https://registry.npmjs.org/file-type cache-miss
+31 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+32 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+33 silly packumentCache corgi:https://registry.npmjs.org/lodash cache-miss
+34 silly packumentCache corgi:https://registry.npmjs.org/multer cache-miss
+35 silly packumentCache corgi:https://registry.npmjs.org/qs cache-miss
+36 silly packumentCache corgi:https://registry.npmjs.org/tmp cache-miss
+37 silly packumentCache corgi:https://registry.npmjs.org/webpack cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/ajv 5043ms (cache revalidated)
+39 silly packumentCache corgi:https://registry.npmjs.org/ajv set size:467559 disposed:false
+40 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fcore 5235ms (cache revalidated)
+41 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcore set size:721258 disposed:false
+42 http fetch GET 200 https://registry.npmjs.org/body-parser 5714ms (cache revalidated)
+43 silly packumentCache corgi:https://registry.npmjs.org/body-parser set size:84904 disposed:false
+44 http fetch GET 200 https://registry.npmjs.org/@types/multer/-/multer-2.3.0.tgz 6554ms (cache miss)
+45 http fetch GET 200 https://registry.npmjs.org/minimatch 6119ms (cache revalidated)
+46 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:180838 disposed:false
+47 http fetch GET 200 https://registry.npmjs.org/qs 6011ms (cache revalidated)
+48 silly packumentCache corgi:https://registry.npmjs.org/qs set size:160704 disposed:false
+49 http fetch GET 200 https://registry.npmjs.org/lodash 8033ms (cache revalidated)
+50 silly packumentCache corgi:https://registry.npmjs.org/lodash set size:69555 disposed:false
+51 http fetch GET 200 https://registry.npmjs.org/multer 8066ms (cache revalidated)
+52 silly packumentCache corgi:https://registry.npmjs.org/multer set size:75486 disposed:false
+53 http fetch GET 200 https://registry.npmjs.org/tmp 7972ms (cache revalidated)
+54 silly packumentCache corgi:https://registry.npmjs.org/tmp set size:25283 disposed:false
+55 http fetch GET 200 https://registry.npmjs.org/picomatch 8433ms (cache revalidated)
+56 silly packumentCache corgi:https://registry.npmjs.org/picomatch set size:46877 disposed:false
+57 http fetch GET 200 https://registry.npmjs.org/file-type 9432ms (cache revalidated)
+58 silly packumentCache corgi:https://registry.npmjs.org/file-type set size:203822 disposed:false
+59 http fetch GET 200 https://registry.npmjs.org/webpack 9341ms (cache revalidated)
+60 silly packumentCache corgi:https://registry.npmjs.org/webpack set size:2090402 disposed:false
+61 http fetch GET 200 https://registry.npmjs.org/glob 10581ms (cache updated)
+62 silly packumentCache corgi:https://registry.npmjs.org/glob set size:undefined disposed:false
+63 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fplatform-express cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fplatform-express 2780ms (cache revalidated)
+65 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fplatform-express set size:495444 disposed:false
+66 silly packumentCache corgi:https://registry.npmjs.org/@angular-devkit%2fcore cache-miss
+67 silly packumentCache corgi:https://registry.npmjs.org/ajv-formats cache-miss
+68 silly packumentCache corgi:https://registry.npmjs.org/ajv-keywords cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/ajv-formats 1724ms (cache revalidated)
+70 silly packumentCache corgi:https://registry.npmjs.org/ajv-formats set size:63554 disposed:false
+71 http fetch GET 200 https://registry.npmjs.org/ajv-keywords 2167ms (cache revalidated)
+72 silly packumentCache corgi:https://registry.npmjs.org/ajv-keywords set size:53509 disposed:false
+73 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2fcore 2294ms (cache revalidated)
+74 silly packumentCache corgi:https://registry.npmjs.org/@angular-devkit%2fcore set size:1356185 disposed:false
+75 silly packumentCache corgi:https://registry.npmjs.org/express cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/express 1994ms (cache revalidated)
+77 silly packumentCache corgi:https://registry.npmjs.org/express set size:342878 disposed:false
+78 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcommon cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fcommon 976ms (cache revalidated)
+80 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcommon set size:625853 disposed:false
+81 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcli cache-miss
+82 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fcli 1614ms (cache revalidated)
+83 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcli set size:619405 disposed:false
+84 silly packumentCache corgi:https://registry.npmjs.org/inquirer cache-miss
+85 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fconfig cache-miss
+86 silly packumentCache corgi:https://registry.npmjs.org/node-emoji cache-miss
+87 http fetch GET 200 https://registry.npmjs.org/node-emoji 714ms (cache revalidated)
+88 silly packumentCache corgi:https://registry.npmjs.org/node-emoji set size:27488 disposed:false
+89 http fetch GET 200 https://registry.npmjs.org/inquirer 776ms (cache updated)
+90 silly packumentCache corgi:https://registry.npmjs.org/inquirer set size:undefined disposed:false
+91 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fconfig 859ms (cache revalidated)
+92 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fconfig set size:128626 disposed:false
+93 silly packumentCache corgi:https://registry.npmjs.org/external-editor cache-miss
+94 http fetch GET 200 https://registry.npmjs.org/external-editor 375ms (cache revalidated)
+95 silly packumentCache corgi:https://registry.npmjs.org/external-editor set size:17808 disposed:false
+96 silly packumentCache corgi:https://registry.npmjs.org/fork-ts-checker-webpack-plugin cache-miss
+97 silly packumentCache corgi:https://registry.npmjs.org/terser-webpack-plugin cache-miss
+98 silly packumentCache corgi:https://registry.npmjs.org/schema-utils cache-miss
+99 http fetch GET 200 https://registry.npmjs.org/terser-webpack-plugin 120ms (cache revalidated)
+100 silly packumentCache corgi:https://registry.npmjs.org/terser-webpack-plugin set size:213564 disposed:false
+101 http fetch GET 200 https://registry.npmjs.org/schema-utils 133ms (cache revalidated)
+102 silly packumentCache corgi:https://registry.npmjs.org/schema-utils set size:94476 disposed:false
+103 http fetch GET 200 https://registry.npmjs.org/fork-ts-checker-webpack-plugin 341ms (cache revalidated)
+104 silly packumentCache corgi:https://registry.npmjs.org/fork-ts-checker-webpack-plugin set size:608678 disposed:false
+105 silly packumentCache corgi:https://registry.npmjs.org/@angular-devkit%2fschematics cache-miss
+106 silly packumentCache corgi:https://registry.npmjs.org/@angular-devkit%2fschematics-cli cache-miss
+107 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fschematics cache-miss
+108 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fschematics 1257ms (cache revalidated)
+109 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fschematics set size:289836 disposed:false
+110 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2fschematics-cli 1341ms (cache revalidated)
+111 silly packumentCache corgi:https://registry.npmjs.org/@angular-devkit%2fschematics-cli set size:1420294 disposed:false
+112 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2fschematics 1451ms (cache revalidated)
+113 silly packumentCache corgi:https://registry.npmjs.org/@angular-devkit%2fschematics set size:1313843 disposed:false
+114 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fjwt cache-miss
+115 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fjwt 1720ms (cache revalidated)
+116 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fjwt set size:56817 disposed:false
+117 silly ADD node_modules/@types/multer
+118 verbose cwd D:\Lekki\lekki_backend
+119 verbose os Windows_NT 10.0.26100
+120 verbose node v24.12.0
+121 verbose npm  v11.6.2
+122 verbose exit 0
+123 info ok

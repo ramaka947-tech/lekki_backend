@@ -1,0 +1,19 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Lekki\lekki_backend\.npmrc
+5 silly config load:file:C:\Users\Admin\.npmrc
+6 silly config load:file:C:\Users\Admin\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec prisma migrate dev --name media_en_base
+8 verbose argv "exec" "--" "prisma" "migrate" "dev" "--name" "media_en_base"
+9 verbose logfile logs-max:10 dir:D:\Lekki\lekki_backend\npm-cache\_logs\2026-12-11T21_46_55_925Z-
+10 verbose logfile D:\Lekki\lekki_backend\npm-cache\_logs\2026-12-11T21_46_55_925Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd D:\Lekki\lekki_backend
+14 verbose os Windows_NT 10.0.26100
+15 verbose node v24.12.0
+16 verbose npm  v11.6.2
+17 verbose exit 0
+18 info ok
